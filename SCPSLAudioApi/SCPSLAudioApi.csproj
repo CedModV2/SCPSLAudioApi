@@ -42,12 +42,13 @@
     -->
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" HintPath="$(SL_REFERENCES)\Assembly-CSharp-Publicized.dll" />
-        <Reference Include="Assembly-CSharp-FirstPass" HintPath="$(SL_REFERENCES)\Assembly-CSharp-FirstPass.dll" />
         <Reference Include="CommandSystem.Core" HintPath="$(SL_REFERENCES)\CommandSystem.Core.dll" />
         <Reference Include="Costura, Version=5.8.0.0, Culture=neutral, PublicKeyToken=9919ef960d84173d">
           <HintPath>..\packages\Costura.Fody.5.8.0-alpha0098\lib\netstandard1.0\Costura.dll</HintPath>
           <Private>True</Private>
+        </Reference>
+        <Reference Include="DigitalDust">
+          <HintPath>..\..\CedMod\Assembly-CSharp\References\DigitalDust.dll</HintPath>
         </Reference>
         <Reference Include="Microsoft.Win32.Primitives, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
           <HintPath>..\packages\Microsoft.Win32.Primitives.4.3.0\lib\net46\Microsoft.Win32.Primitives.dll</HintPath>
@@ -55,6 +56,9 @@
         </Reference>
         <Reference Include="Mirror" HintPath="$(SL_REFERENCES)\Mirror.dll" />
         <Reference Include="mscorlib" />
+        <Reference Include="Northwood.SCPSL">
+          <HintPath>..\..\CedMod\Assembly-CSharp\References\Northwood.SCPSL-Publicized.dll</HintPath>
+        </Reference>
         <Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)\NorthwoodLib.dll" />
         <Reference Include="NVorbis, Version=0.10.5.0, Culture=neutral, PublicKeyToken=null">
           <HintPath>..\packages\NVorbis.0.10.5\lib\net45\NVorbis.dll</HintPath>
